@@ -77,7 +77,8 @@ tienda-quesos/
 
 ## Integrantes
 
-- (Apellidos y nombres)
-- (Apellidos y nombres)
-- (Apellidos y nombres)
-- (Apellidos y nombres)
+Carhuas Cutipa, Paula Sarela
+Quiña Mamani, Shayla Vanessa
+Rodrigo Miranda, María Fernanda Guadalupe
+Chilo Gordillo, Nazareth Belu
+
